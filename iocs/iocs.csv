@@ -1,0 +1,5 @@
+type,value,source,evidence,first_seen,last_seen,confidence,notes
+ip,93.152.209.36,HTTP,Packets 24675-30177,2026-11-10T19:22:07.728744+01:00,2026-11-10T21:24:25.096613+01:00,high,Remote IP associated with NetSupport HTTP communication
+uri,http://93.152.209.36/fakeurl.htm,HTTP,125 POST requests,2026-11-10T19:22:07.728744+01:00,2026-11-10T21:24:25.096613+01:00,high,Repeated URI associated with NetSupport communication
+user_agent,NetSupport Manager/1.3,HTTP,125 POST requests,2026-11-10T19:22:07.728744+01:00,2026-11-10T21:24:25.096613+01:00,high,User-Agent observed in all 125 requests
+server_header,NetSupport Gateway/1.92 (Windows NT),HTTP,HTTP response packet inspected,,,high,Server identification observed in HTTP response
